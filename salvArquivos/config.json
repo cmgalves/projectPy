@@ -1,0 +1,38 @@
+{
+  "source_folders": [
+    "e:/majic",
+    "e:/totvs",
+    "e:/projetos"
+  ],
+  "destination_folders": [
+    "e:/bkp",
+    "c:/bkp"
+  ],
+  "file_versions_to_keep": 5,
+  "ignore": {
+    "files": [
+      "*.tmp",
+      "*.log",
+      "Thumbs.db",
+      "*.mdf",
+      "*.ldf",
+      "*.bak",
+      "*.zip",
+      "*.7z",
+      "*.lck",
+      "~$*"
+    ],
+    "folders": [
+      ".git",
+      "__pycache__",
+      ".angular",
+      ".firebase",
+      ".gemini",
+      ".vscode",
+      "dist",
+      "z_OLD",
+      "zz_apoio",
+      "node_modules"
+    ]
+  }
+}

@@ -1,0 +1,205 @@
+{
+    "tempo_espera_ms": 2222,
+    "checkpoint": {
+        "button_text": "VPN DPK",
+        "process_names": [
+            "TrGUI.exe",
+            "EPGui.exe",
+            "cpvpn.exe"
+        ],
+        "exe_candidates": [
+            "C:\\Program Files (x86)\\CheckPoint\\Endpoint Connect\\TrGUI.exe",
+            "C:\\Program Files\\CheckPoint\\Endpoint Connect\\TrGUI.exe",
+            "C:\\Program Files (x86)\\CheckPoint\\Endpoint Security\\Endpoint Connect\\TrGUI.exe",
+            "C:\\Program Files\\CheckPoint\\Endpoint Security\\Endpoint Connect\\TrGUI.exe"
+        ],
+        "tray_icon_image": "vpn_icon.png",
+        "tray_icon_steps_right": 0,
+        "tray_expand_image": "",
+        "tray_expand_offset_x": -78,
+        "tray_expand_offset_y": -14,
+        "menu_connect_hotkey": "l",
+        "menu_connect_image": "",
+        "menu_connect_offset_x": 20,
+        "menu_connect_offset_y": 24,
+        "wait_after_open_ms": 2000
+    },
+    "protheus": {
+        "services": [
+            {
+                "name": "License",
+                "path": "E:\\totvs\\license\\bin\\appserver",
+                "exe": "appserver_lic.exe",
+                "args": [
+                    "-console"
+                ],
+                "window_title": "Protheus License Console",
+                "process_name": "appserver_lic.exe",
+                "run_as_admin": true
+            },
+            {
+                "name": "DBAccess",
+                "path": "C:\\totvs\\dbaccess",
+                "exe": "dbaccess64.exe",
+                "args": [
+                    "-console"
+                ],
+                "window_title": "Protheus Dbaccess Console",
+                "process_name": "dbaccess64.exe",
+                "run_as_admin": true
+            },
+            {
+                "name": "AppServer 2501",
+                "path": "E:\\totvs\\ERP2501\\bin\\appserver",
+                "exe": "appserver_2501.exe",
+                "args": [
+                    "-console"
+                ],
+                "window_title": "Protheus AppServer Console",
+                "process_name": "appserver_2501.exe",
+                "run_as_admin": true
+            },
+            {
+                "name": "AppServer REST",
+                "path": "E:\\totvs\\ERP2501\\bin\\appserverRest",
+                "exe": "appserverRest.exe",
+                "args": [
+                    "-console"
+                ],
+                "window_title": "Protheus AppServerrest Console",
+                "process_name": "appserverRest.exe",
+                "run_as_admin": true
+            },
+            {
+                "name": "AppServer Web",
+                "path": "E:\\totvs\\ERP2501\\bin\\appserverWeb",
+                "exe": "appserverWeb.exe",
+                "args": [
+                    "-console"
+                ],
+                "window_title": "Protheus AppServerWeb Console",
+                "process_name": "appserverWeb.exe",
+                "run_as_admin": true
+            }
+        ]
+    },
+    "logins": [
+        
+        {
+            "cod": "2",
+            "descricao": "LOCAL",
+            "user": "calves",
+            "senha": "ca2026@#Totvs",
+            "tab": 1,
+            "enter": 1
+        },
+        {
+            "cod": "3",
+            "descricao": "DESCARPACK eu",
+            "user": "TOTALIT.CALVES",
+            "senha": "ca1971@#GrupoElfa",
+            "tab": 1,
+            "enter": 1
+        },
+        {
+            "cod": "3.1",
+            "descricao": "DESCARPACK admin",
+            "user": "ADMIN",
+            "senha": ".#OnT604Bg-4.",
+            "tab": 1,
+            "enter": 1
+        },
+        {
+            "cod": "3.2",
+            "descricao": "NEXUS - Cláudio Alves",
+            "user": "claudio.alves-ext",
+            "senha": "Elfa@2026",
+            "tab": 1,
+            "enter": 1
+        },
+        {
+            "cod": "4.1",
+            "descricao": "GITLAB - DESCARPACK",
+            "user": "claudio.alves-EXT",
+            "senha": "glpat-vh1H7C7_gnh8Y8W5wox2FG86MQp1OjQ4CA.01.0y1dpencp"
+        },
+        {
+            "cod": "50",
+            "descricao": "MB",
+            "user": "claudio.alves",
+            "senha": "ca1971@#Plasticos",
+            "tab": 1,
+            "enter": 1
+        },
+        {
+            "cod": "51",
+            "descricao": "MB - Brunno",
+            "user": "brunno.ferreira",
+            "senha": "Bf@mb2025",
+            "tab": 1,
+            "enter": 1
+        },
+        {
+            "cod": "6",
+            "descricao": "GERAR CNPJ",
+            "user": "",
+            "senha": ""
+        },
+        {
+            "cod": "7",
+            "descricao": "GERAR CPF",
+            "user": "",
+            "senha": ""
+        },
+        {
+            "cod": "9",
+            "descricao": "SUPORTE TOTALIT",
+            "user": "calves@totalitsolutions.com.br",
+            "senha": "ca1971@#Totalit"
+        },
+        {
+            "cod": "11",
+            "descricao": "TOTVS CLIENTE PORTAL",
+            "user": "claudio.alves-EXT@grupoelfa.com.br",
+            "senha": "AINDA ADEFINIR",
+            "tab": 1,
+            "enter": 1
+        },
+        {
+            "cod": "12",
+            "descricao": "TOTVS LOCAL SMART",
+            "user": "smart",
+            "senha": "SmartView#@*98091@#",
+            "tab": 1,
+            "enter": 1
+        },
+        {
+            "cod": "10",
+            "descricao": "BAKELS",
+            "user": "PESAGEMTESTE",
+            "senha": "575898Bkls@@",
+            "tab": 1,
+            "enter": 1
+        },
+        {
+            "cod": "51",
+            "descricao": "BAKELS",
+            "user": "ADMIN",
+            "senha": "JL@&kk79",
+            "tab": 1,
+            "enter": 1
+        },
+        {
+            "cod": "9a",
+            "descricao": "gmail",
+            "user": "javitticWillforceCmgalves",
+            "senha": "ca1971@#CincoFuriosos"
+        },
+        {
+            "cod": "8",
+            "descricao": "PIADINA-CUMBUCA",
+            "user": "admin",
+            "senha": ""
+        }
+    ]
+}

@@ -1,0 +1,21 @@
+# Regras de exclusao de pastas
+# Formatos aceitos:
+# - name:<nome_exato>
+# - prefix:<inicio_do_nome>
+# - contains:<trecho_no_nome>
+# - source:<pasta_origem>
+# - destination:<pasta_destino>
+# Linhas sem prefixo sao tratadas como name:<linha>
+
+source:E:\majic
+destination:F:\dd
+
+
+prefix:_
+prefix:.
+name:android
+name:ios
+name:web
+name:windows
+name:node_modules
+contains:old
